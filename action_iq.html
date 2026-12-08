@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>VOICE 2.0 - Action IQ</title>
+<link rel="stylesheet" href="css/voice.css">
+<script src="js/page-bridge.js"></script>
+</head>
+<body>
+<div id="shell">
+<main class="pg">
+<section id="pg-ai" data-pg="ai"><div id="vai"></div></section>
+<div hidden><section id="pg-dd" data-pg="dd">
+<div id="vwx">
+<div id="wov">
+<div class="aibn" id="wbn" hidden></div>
+<div class="ttl"><div><h2>Deep Dive</h2><p class="tk" id="wtk" aria-live="polite"></p><p class="sub">Explore all customer topics across your selected signals. Select a topic to dive deeper.</p></div><div class="help"><button type="button" data-a="help" aria-expanded="false" id="whb"><b>Click here to use VOICE</b></button><div id="whp" hidden><ol><li>Pick the signals and a touchpoint.</li><li>Read the full picture: positive, neutral and negative.</li><li>Open Irritant IQ on any struggling topic to validate, size and locate it.</li></ol></div></div></div>
+<div class="sig" id="wsg" role="group" aria-label="Signals"></div>
+<div class="stab" id="wtb" role="tablist" aria-label="Touchpoints"></div>
+<div class="stab" id="wstb" role="tablist" aria-label="Survey touchpoints" hidden></div>
+<div class="sec" id="wsec"></div>
+<div class="card" id="wkm"></div>
+<div class="card" id="wch"></div>
+<div id="wsp" hidden></div>
+<div id="wmod">
+<div class="sec">What customers are talking about</div>
+<div class="card"><div class="ch"><div><h3>Topics across every sentiment<span class="i" tabindex="0" title="NSS (Net Sentiment Score) = % positive minus % negative comments about a topic, from -100 to +100. It is NPS for what customers say, so it works in every signal." aria-label="NSS definition">i</span></h3><div class="cs" id="wtcs">Grouped by what the other signals say about each topic</div></div><div class="ctls"><label class="per">Measure <span class="i" tabindex="0" title="Choose what the map and the list compare. NSS: how negative or positive the comments are. Impact on tNPS: how much the topic pulls the survey tNPS down or lifts it up (survey only). Number of topic mentions: how often the topic comes up." aria-label="Measure help">i</span> <select id="wms" aria-label="Measure"><option value="nss">NSS (sentiment)</option><option value="imp">Impact on tNPS</option><option value="men">Number of topic mentions</option></select></label><div class="seg" id="wtv" role="group" aria-label="Topic view"></div></div></div>
+<div class="msg" id="wmsg" role="group" aria-label="Signals in this section"></div>
+<div class="flt" id="wso" role="group" aria-label="Filter topics"></div>
+<div id="wtt"></div>
+<div id="wlg"></div>
+<div class="ctl" id="wmg"><label>NSS margin: <b id="wthl">0</b> <input id="wth" type="range" min="0" max="30" step="5" value="0" aria-label="NSS margin"></label><span class="mut"> Signals within this many NSS points of zero are treated as neutral. At the default of 0, a signal is negative when its NSS is below 0 and positive when it is above 0.</span></div>
+<div id="wlo"></div></div>
+</div>
+<div id="wall">
+<div class="two"><div class="card"><h4><i style="background:#00a758"></i>What is working</h4><div id="wwk"></div></div><div class="card"><h4><i style="background:#c8372d"></i>Where customers are struggling</h4><div id="wst"></div></div></div>
+</div>
+<div class="ai" id="wci" hidden></div>
+<div id="wsvn" class="card" hidden><div class="note" style="margin:0">Touchpoint tNPS and the AI insights come from the survey. Tick <b>Survey Responses</b> above to see them.</div></div>
+<div id="wsv">
+<div class="sec">How are we doing by touchpoint</div>
+<div class="tpg" id="wtp"></div>
+<div class="card"><div class="ch"><div><h3>Various touchpoint tNPS over time</h3><div class="cs">Survey only. Tick the touchpoints to compare.</div></div></div><div id="wln"></div></div>
+<div class="ai" id="wai"></div>
+</div>
+<div class="note">Illustrative data only. Layout follows the VOICE 2.0 Deep Dive concept. Topic names, volumes, scores and thresholds are placeholders.</div>
+</div>
+<div id="wdr" hidden></div>
+<div id="wtd" hidden></div>
+<div id="wfb" hidden></div>
+<div id="wkw" hidden></div>
+</div>
+</section></div>
+
+</main>
+<footer class="medf" id="medf"><div class="medi"><span class="medt"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#475467" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg>Need the survey platform itself? Survey results, verbatims and tNPS reporting also live in Medallia.</span><button type="button" class="medb" data-medallia="1">Open Medallia<small>For users with Medallia access</small></button></div></footer>
+<div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+</div>
+<script src="js/topic_data.js"></script>
+<script src="js/deep_dive.js"></script>
+<script src="js/action_iq.js"></script>
+</body>
+</html>

@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>VOICE 2.0 - Customer Journeys</title>
+<link rel="stylesheet" href="css/voice.css">
+<script src="js/page-bridge.js"></script>
+</head>
+<body>
+<div id="shell">
+<main class="pg">
+<section id="pg-cj" data-pg="cj">
+<div id="vcs">
+ <div class="cstop"><div><h2>Customer Journeys</h2><p>Understand how customers move from self-service to assisted channels, and what is driving it. Singapore MVP.</p></div>
+  <div class="cstiles" id="cstiles" role="group" aria-label="Signals used on this page"><button type="button" class="sg part" aria-pressed="mixed" data-why="Customer Journeys uses 4 of the 6 signals: calls, surveys, emails and chats. They are linked together into journeys, so they cannot be switched on or off here."><span class="sgi"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg></span><span><b>All Signals</b><small>4 of 6 used here</small></span><i class="ck" aria-hidden="true">&ndash;</i></button><button type="button" class="sg on" aria-pressed="true" data-why="Call Transcripts are linked into customer journeys, so this signal is always on for this page."><span class="sgi"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg></span><span><b>Call Transcripts</b><small>14,824 calls</small></span><i class="ck" aria-hidden="true">&#10003;</i></button><button type="button" class="sg on" aria-pressed="true" data-why="Survey Responses are linked into customer journeys, so this signal is always on for this page."><span class="sgi"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6h11M9 12h11M9 18h11"/><circle cx="4.5" cy="6" r="1"/><circle cx="4.5" cy="12" r="1"/><circle cx="4.5" cy="18" r="1"/></svg></span><span><b>Survey Responses</b><small>11,690 responses</small></span><i class="ck" aria-hidden="true">&#10003;</i></button><button type="button" class="sg on" aria-pressed="true" data-why="Email Transcripts are linked into customer journeys, so this signal is always on for this page."><span class="sgi"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></span><span><b>Email Transcripts</b><small>8,643 emails</small></span><i class="ck" aria-hidden="true">&#10003;</i></button><button type="button" class="sg on" aria-pressed="true" data-why="Chat Transcripts are linked into customer journeys, so this signal is always on for this page."><span class="sgi"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/></svg></span><span><b>Chat Transcripts</b><small>6,318 chats</small></span><i class="ck" aria-hidden="true">&#10003;</i></button><button type="button" class="sg off" aria-pressed="false" data-why="App Reviews are not linked to individual customer journeys, so they are not used on this page."><span class="sgi"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="3" width="10" height="18" rx="2"/><path d="M11 18h2"/></svg></span><span><b>App Reviews</b><small>3,215 reviews</small></span><i class="ck" aria-hidden="true"></i></button><button type="button" class="sg off" aria-pressed="false" data-why="Social Platforms are not linked to individual customer journeys, so they are not used on this page."><span class="sgi"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="6" cy="12" r="2"/><circle cx="18" cy="6" r="2"/><circle cx="18" cy="18" r="2"/><path d="M8 11l8-4M8 13l8 4"/></svg></span><span><b>Social Platforms</b><small>2,104 mentions</small></span><i class="ck" aria-hidden="true"></i></button></div><div class="csnote">Signals used on this page: calls, surveys, emails and chats, linked into customer journeys. App reviews and social posts are not linked to an individual customer, so they are not used here.</div>
+  <div class="top-actions">
+   <button class="chipco" id="openCo" title="Questions from the SG feedback, for discussion on Monday 26 Oct"><span style="width:16px;height:16px;border-radius:50%;background:#1a1ab5;color:#fff;display:inline-flex;align-items:center;justify-content:center;font-size:10px">Q</span><span>Monday callouts: <span id="coCount">0</span><span id="coAns"></span></span></button>
+   <button class="chipred" id="openItems" title="One metric confirmation per section"><span style="width:16px;height:16px;border-radius:50%;background:#c8372d;color:#fff;display:inline-flex;align-items:center;justify-content:center;font-size:10px">?</span><span>Metrics to confirm with the business: <span id="redCount">0</span> sections</span></button>
+   <label class="switch on" id="flagSw" title="Show or hide the metric / technical flags and the Monday callouts (hide when presenting)"><i></i>Flags</label>
+   <span class="btn static"><svg viewBox="0 0 24 24" width="12" height="12"><path fill="#1d2b45" d="M3 4h18l-7 8v7l-4 2v-9z"/></svg>Filters</span>
+   <span class="btn static">Last 7 days &#9662;</span>
+  </div></div>
+ <div id="csmain"></div>
+ <div id="csov"></div>
+ <aside id="csdrawer" aria-label="Definition panel"></aside>
+ <div id="cstip"></div>
+</div>
+</section>
+<div hidden><section id="pg-dd" data-pg="dd">
+<div id="vwx">
+<div id="wov">
+<div class="aibn" id="wbn" hidden></div>
+<div class="ttl"><div><h2>Deep Dive</h2><p class="tk" id="wtk" aria-live="polite"></p><p class="sub">Explore all customer topics across your selected signals. Select a topic to dive deeper.</p></div><div class="help"><button type="button" data-a="help" aria-expanded="false" id="whb"><b>Click here to use VOICE</b></button><div id="whp" hidden><ol><li>Pick the signals and a touchpoint.</li><li>Read the full picture: positive, neutral and negative.</li><li>Open Irritant IQ on any struggling topic to validate, size and locate it.</li></ol></div></div></div>
+<div class="sig" id="wsg" role="group" aria-label="Signals"></div>
+<div class="stab" id="wtb" role="tablist" aria-label="Touchpoints"></div>
+<div class="stab" id="wstb" role="tablist" aria-label="Survey touchpoints" hidden></div>
+<div class="sec" id="wsec"></div>
+<div class="card" id="wkm"></div>
+<div class="card" id="wch"></div>
+<div id="wsp" hidden></div>
+<div id="wmod">
+<div class="sec">What customers are talking about</div>
+<div class="card"><div class="ch"><div><h3>Topics across every sentiment<span class="i" tabindex="0" title="NSS (Net Sentiment Score) = % positive minus % negative comments about a topic, from -100 to +100. It is NPS for what customers say, so it works in every signal." aria-label="NSS definition">i</span></h3><div class="cs" id="wtcs">Grouped by what the other signals say about each topic</div></div><div class="ctls"><label class="per">Measure <span class="i" tabindex="0" title="Choose what the map and the list compare. NSS: how negative or positive the comments are. Impact on tNPS: how much the topic pulls the survey tNPS down or lifts it up (survey only). Number of topic mentions: how often the topic comes up." aria-label="Measure help">i</span> <select id="wms" aria-label="Measure"><option value="nss">NSS (sentiment)</option><option value="imp">Impact on tNPS</option><option value="men">Number of topic mentions</option></select></label><div class="seg" id="wtv" role="group" aria-label="Topic view"></div></div></div>
+<div class="msg" id="wmsg" role="group" aria-label="Signals in this section"></div>
+<div class="flt" id="wso" role="group" aria-label="Filter topics"></div>
+<div id="wtt"></div>
+<div id="wlg"></div>
+<div class="ctl" id="wmg"><label>NSS margin: <b id="wthl">0</b> <input id="wth" type="range" min="0" max="30" step="5" value="0" aria-label="NSS margin"></label><span class="mut"> Signals within this many NSS points of zero are treated as neutral. At the default of 0, a signal is negative when its NSS is below 0 and positive when it is above 0.</span></div>
+<div id="wlo"></div></div>
+</div>
+<div id="wall">
+<div class="two"><div class="card"><h4><i style="background:#00a758"></i>What is working</h4><div id="wwk"></div></div><div class="card"><h4><i style="background:#c8372d"></i>Where customers are struggling</h4><div id="wst"></div></div></div>
+</div>
+<div class="ai" id="wci" hidden></div>
+<div id="wsvn" class="card" hidden><div class="note" style="margin:0">Touchpoint tNPS and the AI insights come from the survey. Tick <b>Survey Responses</b> above to see them.</div></div>
+<div id="wsv">
+<div class="sec">How are we doing by touchpoint</div>
+<div class="tpg" id="wtp"></div>
+<div class="card"><div class="ch"><div><h3>Various touchpoint tNPS over time</h3><div class="cs">Survey only. Tick the touchpoints to compare.</div></div></div><div id="wln"></div></div>
+<div class="ai" id="wai"></div>
+</div>
+<div class="note">Illustrative data only. Layout follows the VOICE 2.0 Deep Dive concept. Topic names, volumes, scores and thresholds are placeholders.</div>
+</div>
+<div id="wdr" hidden></div>
+<div id="wtd" hidden></div>
+<div id="wfb" hidden></div>
+<div id="wkw" hidden></div>
+</div>
+</section></div>
+<div hidden><section id="pg-ai" data-pg="ai"><div id="vai"></div></section></div>
+
+</main>
+<footer class="medf" id="medf"><div class="medi"><span class="medt"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#475467" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg>Need the survey platform itself? Survey results, verbatims and tNPS reporting also live in Medallia.</span><button type="button" class="medb" data-medallia="1">Open Medallia<small>For users with Medallia access</small></button></div></footer>
+<div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+</div>
+<script src="js/topic_data.js"></script>
+<script src="js/deep_dive.js"></script>
+<script src="js/action_iq.js"></script>
+<script src="js/customer_journeys.js"></script>
+</body>
+</html>

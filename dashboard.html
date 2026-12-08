@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>VOICE 2.0 - Dashboard</title>
+<link rel="stylesheet" href="css/voice.css">
+<script src="js/page-bridge.js"></script>
+</head>
+<body>
+<div id="shell">
+<main class="pg">
+<section id="pg-dash" data-pg="dash">
+<div id="vd">
+
+<div class="hello">
+  <div>
+    <h1>Hello, Username <span class="role lead" id="hrole">Leadership</span></h1>
+    <p id="hsub">See what&rsquo;s changing, why it matters and where leadership attention may be needed.</p>
+  </div>
+  <div class="rolebox"><div class="rbt"><b>Click here to use VOICE</b><button type="button" class="sall" data-rf="1" aria-expanded="false"><svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="#475467" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M3 5h18l-7 8v6l-4-2v-4z"/></svg>See all filters</button></div><div class="rbs">Select a role to see information tailored to your needs</div><div class="rchips" role="group" aria-label="Role"><button type="button" class="rchip lead" data-role="lead" aria-pressed="true">Leadership</button>  <button type="button" class="rchip cx" data-role="cx" aria-pressed="false">Customer Experience</button><button type="button" class="rchip ops" data-role="ops" aria-pressed="false">Cross-Functional / Operations</button><button type="button" class="rchip gen" data-role="gen" aria-pressed="false">Generic User</button></div><div class="rcur" id="rcur" aria-live="polite">Showing the Leadership view</div><div class="rtags" id="rtags" hidden><span class="tag">Market: Japan</span><span class="tag">Time: Last 7 days</span><span class="tag">+8 more</span></div></div>
+</div>
+
+<div class="sig lockrow" id="sigrow" role="group" aria-label="Signals. Fixed to All Signals on role views">
+  <button type="button" class="sg lock" role="checkbox" aria-checked="true" aria-disabled="true" data-lock="1" title="Role views always show All Signals, so signals cannot be selected here. Open Deep Dive to look at one signal or a mix."><b>All Signals</b><small>26,867 signals</small><i aria-hidden="true">&#10003;</i></button>
+  <button type="button" class="sg lock" role="checkbox" aria-checked="true" aria-disabled="true" data-lock="1" title="Role views always show All Signals, so signals cannot be selected here. Open Deep Dive to look at one signal or a mix."><b>Call Transcripts</b><small>14,824 calls</small><i aria-hidden="true">&#10003;</i></button>
+  <button type="button" class="sg lock" role="checkbox" aria-checked="true" aria-disabled="true" data-lock="1" title="Role views always show All Signals, so signals cannot be selected here. Open Deep Dive to look at one signal or a mix."><b>Survey Responses</b><small>11,690 responses</small><i aria-hidden="true">&#10003;</i></button>
+  <button type="button" class="sg lock" role="checkbox" aria-checked="true" aria-disabled="true" data-lock="1" title="Role views always show All Signals, so signals cannot be selected here. Open Deep Dive to look at one signal or a mix."><b>Email Transcripts</b><small>8,643 emails</small><i aria-hidden="true">&#10003;</i></button>
+  <button type="button" class="sg lock" role="checkbox" aria-checked="true" aria-disabled="true" data-lock="1" title="Role views always show All Signals, so signals cannot be selected here. Open Deep Dive to look at one signal or a mix."><b>Chat Transcripts</b><small>6,318 chats</small><i aria-hidden="true">&#10003;</i></button>
+  <button type="button" class="sg lock" role="checkbox" aria-checked="true" aria-disabled="true" data-lock="1" title="Role views always show All Signals, so signals cannot be selected here. Open Deep Dive to look at one signal or a mix."><b>App Reviews</b><small>3,215 reviews</small><i aria-hidden="true">&#10003;</i></button>
+  <button type="button" class="sg lock" role="checkbox" aria-checked="true" aria-disabled="true" data-lock="1" title="Role views always show All Signals, so signals cannot be selected here. Open Deep Dive to look at one signal or a mix."><b>Social Platforms</b><small>2,104 mentions</small><i aria-hidden="true">&#10003;</i></button>
+</div>
+<div class="signote"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#667085" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>Role views always show All Signals. Signals cannot be selected here.</div>
+
+<div id="v-lead">
+<!-- 1 -->
+<section class="sec" data-dashboard-interest="summary">
+  <div class="sh"><span class="sn">1</span>What needs leadership attention?</div>
+  <div class="brief">
+    <h3>Leadership Briefing <small>(AI-generated observations based on customer signals, journey performance, and business metrics. Use as a starting point for investigation, not as a final conclusion).</small></h3>
+    <div class="bg">
+      <div class="bc"><div class="bt"><span class="no">1</span>Increased discussion related to claims turnaround</div>
+        <h5>Insight Summary</h5><p>Customer discussion related to claims turnaround increased during the selected period. Signals show higher mention volume and more negative feedback compared with the previous period.</p>
+        <div class="bcc"><div><h5>Observed signals</h5><ul><li>Mentions <span class="up">&#9650; 42%</span></li><li>Complaints (428) <span class="up">&#9650; 18%</span></li><li>Negative sentiment <span class="up">&#9650; 41%</span></li></ul></div><div><h5>Related areas</h5><ul><li>Claims Journey</li><li>Claims Turnaround Experience</li></ul></div></div>
+        <a class="lnk" style="margin-top:10px" href="#" data-go="dd" data-t="0"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#c8372d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M8.5 12h7M12.5 8.5L16 12l-3.5 3.5"/></svg>View evidence in Deep Dive</a></div>
+      <div class="bc"><div class="bt"><span class="no">2</span>Authentication issues were frequently mentioned</div>
+        <h5>Insight Summary</h5><p>Authentication-related topics appeared frequently across customer signals. Further investigation may help determine which channels or touchpoints are most affected.</p>
+        <div class="bcc"><div><h5>Observed signals</h5><ul><li>Calls (2.4K) <span class="up">&#9650; 16%</span></li><li>Digital feedback (684) <span class="up">&#9650; 9%</span></li><li>Negative mentions (1.1K) <span class="up">&#9650; 20%</span></li></ul></div><div><h5>Related areas</h5><ul><li>Digital Experience</li><li>Authentication Journey</li></ul></div></div>
+        <a class="lnk" style="margin-top:10px" href="#" data-go="dd" data-t="2"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#c8372d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M8.5 12h7M12.5 8.5L16 12l-3.5 3.5"/></svg>View evidence in Deep Dive</a></div>
+      <div class="bc"><div class="bt"><span class="no">3</span>Positive feedback related to navigation increased</div>
+        <h5>Insight Summary</h5><p>Positive feedback related to navigation increased during the selected period. Supporting evidence can provide further context on the experiences associated with this change.</p>
+        <div class="bcc"><div><h5>Observed signals</h5><ul><li>Positive mentions (1.8K) <span class="upg">&#9650; 23%</span></li><li>Digital feedback (3.6K) <span class="upg">&#9650; 15%</span></li><li>Navigation complaints (214) <span class="upg">&#9660; 11%</span></li></ul></div><div><h5>Related areas</h5><ul><li>Digital Self-Service</li><li>Navigation Experience</li></ul></div></div>
+        <a class="lnk" style="margin-top:10px" href="#" data-go="dd" data-t="8"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#c8372d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M8.5 12h7M12.5 8.5L16 12l-3.5 3.5"/></svg>View evidence in Deep Dive</a></div>
+    </div>
+    <p class="bfoot">How topics are selected: highlights reflect key changes observed over the last 7 days, based on volume, change in volume, sentiment shift and impact to NSS. &nbsp;|&nbsp; Last 7 days &nbsp;|&nbsp; Updated October 2026</p>
+  </div>
+</section>
+
+<!-- 2 -->
+<section class="sec" data-dashboard-interest="summary">
+  <div class="sh"><span class="sn">2</span>What changed and why does it matter?</div>
+  <div class="card">
+    <div class="ch"><div><h3>Key Metrics <span class="i" title="Headline measures for the selected period">i</span></h3><div class="cs">Data window: Last 7 days</div></div><a class="lnk" href="#" data-go="toast" data-msg="The full KPI page is not part of this concept yet."><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#c8372d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M8.5 12h7M12.5 8.5L16 12l-3.5 3.5"/></svg>View all KPIs</a></div>
+    <div class="km">
+      <div class="kc"><h4>tNPS Digital Touchpoint</h4><div class="mut">Digital customer experience</div><p class="w"><b>Why it matters</b> - Shows how customers rate their recent digital experience and whether digital touchpoints are meeting expectations.</p><div class="kv">42</div><div class="upg">&#9650; 3 pts <span class="mut">vs. prior 7 days</span></div><div id="k1"></div><b style="font-size:11px">Supporting breakdown</b><ul><li><span>CWS</span><span>46 <span class="upg">&#9650; 9 pts</span></span></li><li><span>Mobile App</span><span>41 <span class="up">&#9660; 1 pt</span></span></li><li><span>Digital servicing</span><span>38 <span class="upg">&#9650; 2 pts</span></span></li></ul></div>
+      <div class="kc"><h4>Monthly Active Users</h4><div class="mut">Digital adoption</div><p class="w"><b>Why it matters</b> - Shows how many customers are actively using digital channels and whether adoption is growing.</p><div class="kv">17K</div><div class="up">&#9660; 8.4% <span class="mut">vs. prior 7 days</span></div><div id="k2"></div><b style="font-size:11px">Digital activity</b><ul><li><span>CWS</span><span>3K <span class="upg">&#9650; 2%</span></span></li><li><span>Mobile App</span><span>9K <span class="upg">&#9650; 4%</span></span></li><li><span>Other digital</span><span>5K <span class="upg">&#9650; 4%</span></span></li></ul></div>
+      <div class="kc"><h4>Calls per 1,000 Digitally Active Customers</h4><div class="mut">Assisted service demand</div><p class="w"><b>Why it matters</b> - Shows how frequently digitally active customers still require call-centre support.</p><div class="kv">74</div><div class="up">&#9660; 11% <span class="mut">vs. prior 7 days</span></div><div id="k3"></div><b style="font-size:11px">Top call drivers</b><ul><li><span>CWS</span></li><li><span>Authentication issues</span></li><li><span>Policy servicing</span></li></ul></div>
+      <div class="kc prop" id="kprop"></div>
+      </div>
+    <div class="lgd"><span><i class="dot" style="background:#00a758"></i>Improving</span><span><i class="dot" style="background:#f5a623"></i>Stable</span><span><i class="dot" style="background:#e8553d"></i>Declining</span><span><i class="dot" style="background:#8a1c14"></i>Critical Decline</span></div>
+    <div class="note" style="margin-top:6px">The dotted tile is a proposal that has not been confirmed: pick an option in the tile to compare. Customer counts move slowly, so the proposals are compared with the prior year and show the last 12 months. The other KPIs use the last 7 days.</div>
+  </div>
+</section>
+
+<!-- 3 -->
+<section class="sec" data-dashboard-interest="customer" data-dashboard-pinned="lead">
+  <div class="sh"><span class="sn">3</span>Where is customer friction impacting the business?</div>
+  <div class="hs">
+    <div class="card">
+      <div class="ch"><div><h3>Customer impact hotspots <span class="i" title="Journeys where friction is creating material business concern">i</span></h3><div class="cs">Where customer friction is creating material business concern.</div></div><a class="lnk" href="#" data-go="cj"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#c8372d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M8.5 12h7M12.5 8.5L16 12l-3.5 3.5"/></svg>View Customer journey</a></div>
+      <div class="tw"><table><thead><tr><th>Journey</th><th>tNPS &amp; vs. target</th><th>NSS</th><th>Top Irritant</th><th>Operational Drivers</th></tr></thead><tbody>
+        <tr><td><b>Claims Journey</b></td><td>28 <span class="up">(&#9660; 7 pts)</span></td><td>52</td><td>Claim Turnaround</td><td>Turnaround time <span class="up">&#9650; 18%</span> &nbsp; Repeat contacts <span class="up">&#9650; 15%</span></td></tr>
+        <tr><td><b>Status Check Journey</b></td><td>32 <span class="up">(&#9660; 8 pts)</span></td><td>60</td><td>Lack of status updates</td><td>Update delays <span class="up">&#9650; 12%</span> &nbsp; Repeat contacts <span class="up">&#9650; 10%</span></td></tr>
+        <tr><td><b>Servicing Journey</b></td><td>26 <span class="up">(&#9660; 4 pts)</span></td><td>56</td><td>Repeat contact drivers</td><td>AHT <span class="up">&#9650; 11%</span> &nbsp; Case reopen rate <span class="up">&#9650; 9%</span></td></tr>
+        <tr><td><b>Purchase Journey</b></td><td>42 <span class="upg">(&#9650; 2 pts)</span></td><td>74</td><td>Application complexity</td><td>Drop off rate <span class="upg">&#9660; 6%</span> &nbsp; Completion time <span class="upg">&#9660; 5%</span></td></tr>
+        <tr><td><b>Renewal Journey</b></td><td>38 <span class="mut">(On target)</span></td><td>70</td><td>Payment reminders</td><td>Payment success <span class="upg">&#9650; 5%</span> &nbsp; Failed payments <span class="up">&#9650; 3%</span></td></tr>
+      </tbody></table></div>
+      <div class="lgd"><span><i class="dot" style="background:#00a758"></i>Good</span><span><i class="dot" style="background:#f5c15b"></i>Fair</span><span><i class="dot" style="background:#f5a623"></i>Needs attention</span><span><i class="dot" style="background:#c8372d"></i>Poor</span></div>
+    </div>
+    <div class="cso">
+      <h3 style="font-size:13px"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#1d2b45" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12a8 8 0 0 1 14-5l2-2v6h-6l2.2-2.2A6 6 0 0 0 6 12M20 12a8 8 0 0 1-14 5l-2 2v-6h6l-2.2 2.2A6 6 0 0 0 18 12"/></svg>Channel Switch Overview</h3>
+      <div class="mut" style="margin-top:2px">How customers move from non-assisted to assisted channels.</div>
+      <div class="it"><span class="ic" style="background:#1a6fd1"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round"><path d="M4 12h16M14 6l6 6-6 6"/></svg></span><div><span class="mut">Total customers switching</span><b class="n">24,150</b><span class="up">&#9650; 11%</span> <span class="mut">vs. prior 7 days</span></div></div>
+      <div class="it"><span class="ic" style="background:#e8553d"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round"><rect x="4" y="5" width="16" height="12" rx="1"/></svg></span><div><span class="mut">CWS (Switch Rate)</span><b class="n">24%</b><span class="up">&#9660; 14%</span> <span class="mut">vs. prior 7 days</span></div></div>
+      <div class="it"><span class="ic" style="background:#1a1ab5"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg></span><div><span class="mut">Call Center (Switch Rate)</span><b class="n">32%</b><span class="up">&#9650; 31%</span> <span class="mut">vs. prior 7 days</span></div></div>
+      <a class="lnk" href="#" data-go="cj"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#c8372d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M8.5 12h7M12.5 8.5L16 12l-3.5 3.5"/></svg>Explore Channel switching</a>
+    </div>
+  </div>
+</section>
+
+<!-- 4 -->
+<section class="sec" data-dashboard-pinned="lead">
+  <div class="sh"><span class="sn">4</span>What should I focus on?</div>
+  <div class="f4">
+
+    <!-- ===== Better 100 tile (replaces Priority initiatives) ===== -->
+    <div class="card b100" id="b100" data-dashboard-interest="actions">
+      <div class="bh">
+        <div>
+          <h3><span class="bmark">Better 100 <em>PRIORITY</em></span><span class="i" title="Better 100 tracks customer irritants found in VOICE through to resolution. Completed = resolved. In progress = being worked on, with a health status. Not started = logged, not yet picked up.">i</span></h3>
+          <div class="cs">Customer irritants identified through VOICE and tracked to resolution</div>
+        </div>
+        <a class="lnk" href="#" data-go="ai"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#c8372d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M8.5 12h7M12.5 8.5L16 12l-3.5 3.5"/></svg>Explore Better 100</a>
+      </div>
+
+      <div class="kp" id="kp"></div>
+
+      <div class="bb">
+        <div class="bbh"><b>Where the irritants stand</b><span class="mut" id="stkcap"></span></div>
+        <div class="stk" id="stk" role="img"></div>
+      </div>
+
+      <div class="bb">
+        <div class="bbh"><b id="hbt">Health of irritants in progress</b><span class="mut">Select a status to see examples</span></div>
+        <div class="hb" id="hb" role="group" aria-label="Health of irritants in progress"></div>
+        <div class="hl" id="hl" role="group" aria-label="Filter by health"></div>
+      </div>
+
+      <div class="lst" id="lst"></div>
+
+      <div class="ai"><svg width="16" height="16" viewBox="0 0 24 24" fill="#1d2b45" style="flex:none;margin-top:1px" aria-hidden="true"><path d="M12 2l2 7 7 2-7 2-2 7-2-7-7-2 7-2z"/></svg><div id="aic"></div></div>
+
+      <div class="soon"><i>Coming soon</i> Better X programme tracking will appear here</div>
+    </div>
+
+    <!-- Business risks & opportunities (unchanged) -->
+    <div class="card rt" data-dashboard-interest="actions customer operations">
+      <div class="ch"><div><h3>Areas to watch &amp; opportunities <span class="i" title="Proposed rule. An area to watch is a signal moving the wrong way for customers or cost, for example complaints, repeat contact or failed log-ins rising. An opportunity is a signal moving the right way, or new customer interest, for example digital use or positive comments rising. Impact shows how many customers, how much cost or how much revenue is affected.">i</span></h3><div class="cs">Emerging signals, split by direction of change.</div></div><a class="lnk" href="#" data-go="dd"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#c8372d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M8.5 12h7M12.5 8.5L16 12l-3.5 3.5"/></svg>View in Deep dive</a></div>
+      <div class="rr">
+        <div class="rcol watch"><h4><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#b45f06" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7-10-7-10-7z"/><circle cx="12" cy="12" r="3"/></svg>Areas to watch</h4><p class="rdef">Moving the wrong way. May need action.</p>
+          <div class="ri watch"><b>Claims dissatisfaction rising</b><div class="rim"><span class="pri wh">High impact</span>Customer retention</div><span class="mut">Evidence: Complaints <span class="evw">&#9650; 118%</span></span></div>
+          <div class="ri watch"><b>Servicing repeat contact increasing</b><div class="rim"><span class="pri wm">Medium impact</span>Cost to serve</div><span class="mut">Evidence: Servicing enquiries <span class="evw">&#9650; 16%</span></span></div>
+          <div class="ri watch"><b>Authentication issues increasing</b><div class="rim"><span class="pri wm">Medium impact</span>Digital adoption</div><span class="mut">Evidence: Calls <span class="evw">&#9650; 16%</span></span></div></div>
+        <div class="rcol opp"><h4><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#0b7a43" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 17l6-6 4 4 8-8M15 7h6v6"/></svg>Opportunities</h4><p class="rdef">Moving the right way. Worth building on.</p>
+          <div class="ri opp"><b>Digital self-service adoption improving</b><div class="rim"><span class="pri oh">High impact</span>Cost reduction</div><span class="mut">Evidence: Completion <span class="evo">&#9650; 64%</span></span></div>
+          <div class="ri opp"><b>Health product interest emerging</b><div class="rim"><span class="pri om">Medium impact</span>Growth opportunity</div><span class="mut">Evidence: Interest mentions <span class="evo">&#9650; 21%</span></span></div>
+          <div class="ri opp"><b>Navigation experience improving</b><div class="rim"><span class="pri om">Medium impact</span>Digital engagement</div><span class="mut">Evidence: Positive mentions <span class="evo">&#9650; 23%</span></span></div></div>
+      </div>
+      <div class="ai"><svg width="16" height="16" viewBox="0 0 24 24" fill="#1d2b45" style="flex:none;margin-top:1px" aria-hidden="true"><path d="M12 2l2 7 7 2-7 2-2 7-2-7-7-2 7-2z"/></svg><div><b>AI commentary</b><br>Prioritize claims experience improvements while accelerating digital adoption opportunities.</div></div>
+      <div class="lgd"><span><i class="dot" style="background:#f08a24"></i>Area to watch</span><span><i class="dot" style="background:#00a758"></i>Opportunity</span><span class="mut">Darker shade = higher impact</span></div>
+      <div class="rnote"><b>How they are told apart (proposed):</b> an area to watch is a signal moving the wrong way for customers or cost. An opportunity is a signal moving the right way, or new customer interest. Impact is how many customers, how much cost or how much revenue is affected.</div>
+    </div>
+  </div>
+</section>
+
+<div class="note" style="text-align:center">Illustrative data only. Layout follows the VOICE 2.0 Dashboard (Leadership view). Better 100 totals of 444 logged and 139 resolved come from the programme commentary of 9 October; the in-progress, not-started and health figures are placeholders to be replaced with the live tracker. The dotted KPI tile shows proposals for a customer-based measure and is not confirmed. Its figures are illustrative: policies in force are anchored to Manulife Japan's published FY2025 figure (1,588 thousand in-force individual policies at 31 March 2026) and rolled forward at the FY2025 full-year pace, and customer counts assume about 1.3 policies per customer.</div>
+</div>
+<div id="v-gen" hidden></div>
+<div id="v-cx" hidden></div>
+<div id="v-ops" hidden></div>
+</div>
+</section>
+
+</main>
+<footer class="medf" id="medf"><div class="medi"><span class="medt"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#475467" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg>Need the survey platform itself? Survey results, verbatims and tNPS reporting also live in Medallia.</span><button type="button" class="medb" data-medallia="1">Open Medallia<small>For users with Medallia access</small></button></div></footer>
+<div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+</div>
+<script src="js/dashboard.js"></script>
+</body>
+</html>

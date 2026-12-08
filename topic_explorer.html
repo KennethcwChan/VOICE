@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>VOICE 2.0 - Topic Explorer</title>
+<link rel="stylesheet" href="css/voice.css">
+<link rel="stylesheet" href="css/topic_explorer.css">
+<script src="js/page-bridge.js"></script>
+</head>
+<body>
+<div id="shell">
+<main class="pg">
+<section id="vte">
+<nav class="te-crumb" aria-label="Breadcrumb"><button type="button" id="te-dashboard">Dashboard</button><span aria-hidden="true">&rsaquo;</span><button type="button" id="te-back">Deep Dive</button><span aria-hidden="true">&rsaquo;</span><span aria-current="page">Topic Explorer</span></nav>
+<header class="te-title">
+ <h1>Topic Explorer</h1>
+ <p>Browse the customer topic hierarchy from Level 1 themes to Level 2 topics and Level 3 irritants.</p>
+ <p class="te-takeaway">Use the hierarchy to find a topic, then open its Level 2 detail in Deep Dive.</p>
+</header>
+<div class="te-note" role="note"><b>Illustrative hierarchy:</b> Level 1 and Level 2 labels follow the current Deep Dive taxonomy. Level 3 examples and their parent links are placeholders, not an agreed production mapping.</div>
+<section class="te-card" aria-label="Topic hierarchy">
+ <div class="te-controls">
+  <div><h2>All topics</h2><p id="te-count" class="te-muted" aria-live="polite"></p></div>
+  <label class="te-search">Search all levels<input id="te-search" type="search" placeholder="Search a topic or irritant" autocomplete="off"></label>
+ </div>
+ <div class="te-legend" aria-hidden="true"><span>Level 1</span><span>Level 2</span><span>Level 3</span></div>
+ <div id="te-tree" class="te-tree"></div>
+ <div id="te-empty" class="te-empty" hidden>No topics match that search. Try another word.</div>
+</section>
+<p class="te-foot">Illustrative data only. Level 3 mapping is to agree.</p>
+</section>
+</main>
+<footer class="medf" id="medf"><div class="medi"><span class="medt">Need the survey platform itself? Survey results, verbatims and tNPS reporting also live in Medallia.</span><button class="medb" type="button" data-medallia="1">Open Medallia<small>For users with Medallia access</small></button></div></footer>
+<div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+</div>
+<script src="js/topic_data.js"></script>
+<script src="js/topic_explorer.js"></script>
+</body>
+</html>
